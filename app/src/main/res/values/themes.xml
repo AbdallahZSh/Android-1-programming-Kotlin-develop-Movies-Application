@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MoviesApplication" parent="Theme.Material3.Dark.NoActionBar"
+        >
+<!--         Customize your light theme here.-->
+        <item name="android:windowBackground">@color/bg</item>
+
+        <item name="colorPrimary">@color/black</item>
+    </style>
+
+    <style name="Theme.MoviesApplication" parent="Base.Theme.MoviesApplication" />
+
+
+
+</resources>

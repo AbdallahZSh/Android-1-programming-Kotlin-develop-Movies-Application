@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <item
+        android:id="@+id/search"
+        android:icon="@drawable/searchicon"
+        android:title="Search"
+        android:iconTint="@color/textSecondary"
+
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction,HardcodedText" />
+    <item
+        android:id="@+id/notification"
+        android:icon="@drawable/bell"
+        android:title="setting"
+        android:iconTint="@color/textSecondary"
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction,HardcodedText" />
+    <item
+        android:id="@+id/setting"
+        android:icon="@drawable/settinghome"
+        android:title="notification"
+        android:iconTint="@color/textSecondary"
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction,HardcodedText" />
+</menu>

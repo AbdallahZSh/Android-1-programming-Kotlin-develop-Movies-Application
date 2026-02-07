@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">MoviesApp</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="movie_categories">
+        <item>Action</item>
+        <item>Drama</item>
+        <item>Imaginary</item>
+        <item>Horror</item>
+        <item>Romantic</item>
+        <item>Historic</item>
+        <item>Cultural</item>
+        <item>Cartoon</item>
+        <item>Comedy</item>
+        <item>Adventure</item>
+        <item>Fantasy</item>
+        <item>Thriller</item>
+        <item>Science Fiction</item>
+        <item>Mystery</item>
+        <item>Crime</item>
+        <item>War</item>
+        <item>Documentary</item>
+        <item>Musical</item>
+        <item>Western</item>
+        <item>Animation</item>
+        <item>Family</item>
+        <item>Quran</item>
+    </string-array>
+
+
+</resources>

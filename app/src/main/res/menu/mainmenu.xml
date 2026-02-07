@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/shereitem"
+        android:title="share"
+        android:icon="@drawable/baseline_share_24"
+        app:showAsAction="always"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/favoritesitem"
+        android:title="⭐ Favorites"
+        app:showAsAction="never"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/notificationsitem"
+        android:title="🔔 Notifications"
+        app:showAsAction="never"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/settingsitem"
+        android:title="⚙ Settings"
+        app:showAsAction="never"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/logoutitem"
+        android:title="🚪 Logout"
+        app:showAsAction="never"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/screenitem"
+        android:title="ScreenShot"
+        app:showAsAction="never"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/aboutItem"
+        android:title="About"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/settingItem"
+        android:title="Setting"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/helpItem"
+        android:title="Help"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/callMeItem"
+        android:title="Call Me"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/instrctionItem"
+        android:title="Inestraction"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/logoutItem"
+        android:title="Log out"
+        android:icon="@drawable/power"
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction,HardcodedText" />
+</menu>

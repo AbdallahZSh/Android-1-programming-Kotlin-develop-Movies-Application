@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="green">#0FE119</color>
+    <color name="red">#FF0000</color>
+    <color name="yallow">#EEFF00</color>
+
+    <color name="bg">#121212</color>          <!-- خلفية عامة -->
+    <color name="cardBg">#1E1E1E</color>      <!-- الكروت -->
+    <color name="primary">#E50914</color>     <!-- لون الأزرار -->
+    <color name="textMain">#FFFFFF</color>
+    <color name="textSecondary">#B3B3B3</color>
+
+    <color name="colorAccent"> #FFFFD700</color>
+    <color name="gray"> #CCCCCC</color>
+
+    <color name="lightYellow"> #FFFFECB3</color>
+    <color name="gold"> #FFFFD700</color>
+
+
+</resources>
